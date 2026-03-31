@@ -1,0 +1,223 @@
+# 📘 Project Document: Smart Knowledge Assistant API (FastAPI First)
+
+## 🔷 1. Project Overview
+
+The **Smart Knowledge Assistant API** is a backend system built using FastAPI that allows users to:
+
+* Register and authenticate securely
+* Upload and manage documents
+* Store and organize content
+* Interact with a chat interface (initially basic)
+
+This project is designed with a **future-ready architecture** to support:
+
+* Chatbot integration
+* Retrieval-Augmented Generation (RAG)
+* AI-powered document querying
+
+---
+
+## 🎯 2. Current Goal (Phase 1)
+
+Focus ONLY on building a **production-ready FastAPI backend** with:
+
+* Clean architecture
+* Scalable design
+* Real-world backend features
+
+GenAI features will be added later without changing core structure.
+
+---
+
+## 🧩 3. Core Features (FastAPI Phase)
+
+### 👤 User Management
+
+* User Signup
+* User Login (JWT Authentication)
+* Password hashing
+* Protected routes
+
+### 📄 Document Management
+
+* Upload documents (PDF/Text)
+* Store metadata in database
+* Retrieve user-specific documents
+
+### 📝 Task / Content Handling
+
+* CRUD operations for stored content
+* Associate documents with users
+
+### 💬 Chat System (Basic)
+
+* Chat endpoint (dummy/static response for now)
+* Structured in a way to plug AI later
+
+---
+
+## 🏗️ 4. System Architecture
+
+### Folder Structure
+
+```
+app/
+  main.py
+  routers/
+    auth.py
+    users.py
+    documents.py
+    chat.py
+  models/
+    user.py
+    document.py
+  schemas/
+    user.py
+    document.py
+    chat.py
+  services/
+    auth_service.py
+    document_service.py
+    chat_service.py
+  core/
+    config.py
+    security.py
+    database.py
+```
+
+---
+
+## ⚙️ 5. Tech Stack
+
+* FastAPI
+* Uvicorn
+* SQLAlchemy (ORM)
+* SQLite (initial) → PostgreSQL (later)
+* Pydantic (validation)
+* JWT (authentication)
+* Passlib / bcrypt (password hashing)
+
+---
+
+## 🚀 6. FastAPI Milestones (Phase-wise Plan)
+
+### 🟢 Milestone 1: Project Setup & Basic APIs
+
+* Setup FastAPI app
+* Create basic routes (`GET`, `POST`)
+* Understand request/response flow
+* Swagger documentation
+
+---
+
+### 🟡 Milestone 2: Project Structure & CRUD
+
+* Introduce APIRouter
+* Create modular structure
+* Implement CRUD APIs for documents
+
+---
+
+### 🟠 Milestone 3: Database Integration
+
+* Setup SQLAlchemy
+* Create models (User, Document)
+* Connect database
+* Perform DB operations
+
+---
+
+### 🔐 Milestone 4: Authentication System
+
+* Implement JWT-based login/signup
+* Password hashing
+* Secure endpoints
+
+---
+
+### 🧠 Milestone 5: Dependency Injection
+
+* Use `Depends()` for:
+
+  * DB sessions
+  * Current user
+* Reusable logic across routes
+
+---
+
+### 📁 Milestone 6: File Upload Handling
+
+* Upload files using `UploadFile`
+* Store files locally (or cloud-ready structure)
+* Link files with users
+
+---
+
+### ⚡ Milestone 7: Async & Background Tasks
+
+* Convert endpoints to async
+* Add background processing (e.g., file processing simulation)
+
+---
+
+### 🚨 Milestone 8: Middleware & Exception Handling
+
+* Add logging middleware
+* Global exception handling
+* Custom error responses
+
+---
+
+### 🧪 Milestone 9: Testing
+
+* Use Pytest
+* Test API endpoints
+* Validate auth & CRUD
+
+---
+
+### 🐳 Milestone 10: Docker & Deployment
+
+* Dockerize application
+* Prepare for deployment
+* Run in production environment
+
+---
+
+## 🔄 7. Future Scope (Phase 2 - GenAI Integration)
+
+*(Not part of current implementation, but planned)*
+
+* Chatbot integration
+* Document embedding generation
+* Vector database integration
+* RAG pipeline for intelligent answers
+
+---
+
+## 💡 8. Key Design Principles
+
+* Clean separation of concerns
+* Scalable architecture
+* Modular services
+* Future-ready for AI integration
+* Production-level coding standards
+
+---
+
+## 📊 9. Expected Outcome
+
+By completing this project, you will have:
+
+* A fully functional FastAPI backend
+* Hands-on experience with real-world backend design
+* Strong understanding of authentication, DB, and APIs
+* A solid base to integrate GenAI features
+
+---
+
+## 💼 10. Resume Description
+
+Built a scalable FastAPI backend with authentication, document management, file handling, and modular architecture, designed for future integration with AI-powered chatbot and RAG systems.
+
+---
